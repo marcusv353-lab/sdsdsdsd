@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="#ff232323" android:padding="20.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/errorimg" android:paddingLeft="5.0dip" android:layout_width="144.0px" android:layout_height="144.0px" android:src="@drawable/error" />
+    <TextView android:textSize="20.0dip" android:textColor="#ffffffff" android:gravity="center" android:id="@id/dialog_message" android:paddingBottom="20.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="unfortunately , this version is not compatible with your device." />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:textColor="#ffffffff" android:id="@id/button_ok" android:background="#ff0074cc" android:layout_width="280.0px" android:layout_height="150.0px" android:text="uninstall" />
+    </LinearLayout>
+</LinearLayout>

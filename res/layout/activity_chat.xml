@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#ff202020" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="30.0dip" android:textColor="#ffffffff" android:gravity="center" android:id="@id/chattitle" android:background="#37000000" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="5.0dip" android:text="..." android:layout_alignParentTop="true" android:layout_marginStart="16.0dip" android:layout_marginEnd="16.0dip" android:layout_alignParentStart="true" android:layout_alignParentEnd="true" />
+    <FrameLayout android:id="@id/framdlayout1" android:background="#ff474747" android:padding="2.0dip" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="10.0dip" android:layout_marginBottom="16.0dip" android:layout_above="@id/messageEditText" android:layout_below="@id/chattitle">
+        <ScrollView android:id="@id/scrollView2" android:background="#ff202020" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:orientation="vertical" android:id="@id/chatLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </ScrollView>
+    </FrameLayout>
+    <EditText android:textColor="#ffffffff" android:textColorHint="#ffffffff" android:id="@id/messageEditText" android:background="#ff323232" android:padding="10.0dip" android:layout_width="273.0dip" android:layout_height="wrap_content" android:layout_marginBottom="12.0dip" android:minHeight="48.0dip" android:hint="Type a message..." android:maxLines="3" android:layout_alignParentBottom="true" android:inputType="text" android:layout_marginStart="25.0dip" android:layout_marginEnd="25.0dip" android:layout_toStartOf="@id/sendButton" android:layout_alignParentStart="true" />
+    <Button android:textSize="25.0dip" android:textColor="#ff008eff" android:gravity="center" android:id="@id/sendButton" android:background="#00000000" android:layout_width="65.0dip" android:layout_height="65.0dip" android:layout_marginTop="2.0dip" android:layout_marginBottom="15.0dip" android:text="➤" android:layout_below="@id/framdlayout1" android:layout_alignParentBottom="true" android:textAlignment="center" android:layout_marginEnd="15.0dip" android:layout_alignParentEnd="true" />
+</RelativeLayout>

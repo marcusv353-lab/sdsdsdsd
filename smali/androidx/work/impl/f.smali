@@ -1,0 +1,30 @@
+.class Landroidx/work/impl/f;
+.super La/b/c/d/e/f/g/h/i/j/k/l/m/o/p/aa/aaa/aaaa/aaab/aabb/aabbaa/ababaa/bababa/fx;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    const/16 v0, 0x12
+
+    const/16 v1, 0x13
+
+    invoke-direct {p0, v0, v1}, La/b/c/d/e/f/g/h/i/j/k/l/m/o/p/aa/aaa/aaaa/aaab/aabb/aabbaa/ababaa/bababa/fx;-><init>(II)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(La/b/c/d/e/f/g/h/i/j/k/l/m/o/p/aa/aaa/aaaa/aaab/aabb/aabbaa/ababaa/bababa/yc0;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "ALTER TABLE `WorkSpec` ADD COLUMN `stop_reason` INTEGER NOT NULL DEFAULT -256"
+
+    invoke-interface {p1, v0}, La/b/c/d/e/f/g/h/i/j/k/l/m/o/p/aa/aaa/aaaa/aaab/aabb/aabbaa/ababaa/bababa/yc0;->z(Ljava/lang/String;)V
+
+    return-void
+.end method
